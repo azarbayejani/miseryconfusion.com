@@ -160,9 +160,9 @@ export default function (eleventyConfig) {
       if ($ogImage.length === 0) return content;
 
       $("head")
-        .find('meta[name="og:image"]')
+        .find('meta[property="og:image"]')
         .replaceWith(
-          `<meta name="og:image" content="${WEBSITE_URL}${$ogImage.attr("src")}">`,
+          `<meta property="og:image" content="${WEBSITE_URL}${$ogImage.attr("src")}">`,
         );
       return $.html();
     }
