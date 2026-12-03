@@ -2,24 +2,52 @@
 layout: main
 ---
 
-<section>
-  <p>
-    <em>the website of Bobby Azarbayejani (aka 'nohup')</em>
+<section class="home">
+  <p class="home__line">
+    <span>👋</span>
+    <span>
+      I'm Bobby Azarbayejani (aka <em>'nohup'</em>): a DJ, producer, multimedia
+      artist, and tool builder living in Seattle, WA.
+    </span>
   </p>
+  <p class="home__line">
+    <span>☁️</span>
+    <span>
+      I'm working on <a href="/tempo-adjust"><em>Tempo Adjust</em></a> and some
+      <a href="/tools">other tools for DJs</a>
+    </span>
+  </p>
+  <p class="home__line">
+    <span>✉️</span>
+    <a href="mailto:contact@miseryconfusion.com">contact@miseryconfusion.com</a>
+  </p>
+</section>
 
-  <p>
-    <a href="mailto:contact@miseryconfusion.com"
-      >✉️ contact@miseryconfusion.com</a
+<section class="home">
+  <p class="home__line">
+    <span>📬</span>
+    <span
+      >I send an occasional email about my music, shows, and inventions</span
     >
   </p>
-
-  <p>
-    <small
-      >☁️ currently working on
-      <a href="/tempo-adjust"><em>Tempo Adjust</em></a> and some
-      <a href="/tools">other tools for DJs</a></small
-    >
-  </p>
+  <form
+    action="https://buttondown.com/api/emails/embed-subscribe/miseryconfusion"
+    method="post"
+    class="embeddable-buttondown-form subscribe"
+  >
+    <div class="subscribe__row">
+      <input
+        type="email"
+        name="email"
+        id="bd-email"
+        placeholder="your email"
+        aria-label="Your email"
+        autocomplete="email"
+        required
+      />
+      <input type="submit" value="Subscribe" />
+    </div>
+  </form>
 
   <img
     src="/images/parasyte.png"

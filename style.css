@@ -608,6 +608,79 @@ ul li {
   }
 }
 
+/* Homepage sections: no headings, just a few lines each led by an emoji. */
+.home {
+  p {
+    margin: 0.5em 0;
+  }
+
+  /* An emoji in its own column, so wrapped text lines up with the text
+     above it and not under the emoji. */
+  .home__line {
+    display: grid;
+    grid-template-columns: 1.6em 1fr;
+    justify-items: start;
+  }
+
+  /* Keep the signup field close to the sentence that introduces it. */
+  p:has(+ .subscribe) {
+    margin-bottom: 0.25em;
+  }
+
+  /* Line the signup field up with the text column, past the emoji. */
+  .subscribe {
+    margin-left: 1.6em;
+  }
+
+  .full-width-image {
+    margin: 0.75em 0 0.5em;
+  }
+}
+
+/* Newsletter signup on the homepage: email field and button on one row. */
+.subscribe {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 0.25em 0 0.75em;
+  /* The inputs keep the browser's native look; this lets them follow dark
+     mode. */
+  color-scheme: light dark;
+
+  /* Browsers give inputs their own font (Arial in Chrome), so use the
+     page's font, a step smaller than the body text. */
+  input {
+    font-family: inherit;
+    font-size: 0.875em;
+  }
+
+  /* On touch screens stay at 16px: iOS Safari zooms the page when a field
+     with smaller text is focused. */
+  @media (pointer: coarse) {
+    input {
+      font-size: 1em;
+    }
+  }
+
+  input[type="email"] {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+}
+
+.subscribe__row {
+  display: flex;
+  /* Stretch so the button is as tall as the email field. */
+  align-items: stretch;
+  flex: 1 1 260px;
+  gap: 8px;
+  /* Without this the row refuses to shrink below the field's default width
+     and overflows narrow screens. */
+  min-width: 0;
+  max-width: 420px;
+}
+
 .full-width-image {
   width: 100%;
   height: auto;
